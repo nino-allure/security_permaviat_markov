@@ -40,6 +40,7 @@
 		$mysqli->query("UPDATE `users` SET `password`='".md5($password)."' WHERE `login` = '".$login."'");
 		// отсылаем на почту
 		//mail($login, 'Безопасность web-приложений КГАПОУ "Авиатехникум"', "Ваш пароль был только что изменён. Новый пароль: ".$password);
+		if($id != -1) logEvent($mysqli, 'recovery', 'Пользователь с логином: ' . $login . ' запросил восстановление пароля', $id, $login);
 	}
 	
 	echo $id;

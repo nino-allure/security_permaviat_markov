@@ -15,6 +15,8 @@
 	
 	if($id != -1) {
 		$_SESSION['user'] = $id;
+		beginUserSession($mysqli, $id);
+		logEvent($mysqli, 'login', 'Пользователь с логином: ' . $login . ' авторизовался', $id, $login);
 	}
 	echo md5(md5($id));
 ?>
