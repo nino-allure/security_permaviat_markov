@@ -44,7 +44,6 @@
 		$description = mb_substr($description, 0, 1000);
 		if ($login !== null) $login = mb_substr($login, 0, 255);
 
-		// 1) таблица logs
 		try {
 			$stmt = $mysqli->prepare("INSERT INTO `logs` (`created_at`, `ip`, `user_id`, `login`, `action`, `description`) VALUES (?, ?, ?, ?, ?, ?)");
 			$stmt->bind_param('ssisss', $now, $ip, $userId, $login, $action, $description);
