@@ -1,13 +1,17 @@
 @font-face {
   font-family: pat_fonts;
+
   src: url(fonts/OpenSans-Regular.ttf);
 }
 
 html,
 body {
   padding: 0px;
+
   margin: 0px;
+
   background-color: #f8f9fa;
+
   font-family: pat_fonts;
 }
 
@@ -17,39 +21,57 @@ body {
 
 .space {
   height: 125px;
+
   width: 100%;
 }
 
 .top-menu {
   width: 100%;
+
   height: 100px;
+
   background-color: #ffffff;
+
   border-bottom: 1px solid #dadce0;
+
   position: fixed;
 }
 
 .top-menu img {
   width: 50px;
+
   height: 50px;
+
   margin-left: 100px;
+
   margin-top: 25px;
+
   float: left;
+
   margin-right: 25px;
 }
 
 .top-menu .singin {
   margin-right: 35px;
+
   margin-top: 25px;
+
   float: right;
+
   display: none;
 }
 
 .top-menu .singin img {
   width: 50px;
+
   height: 50px;
+
   margin-left: 0px;
+
   margin-top: 0px;
+
   margin-right: 0px;
+
   border-radius: 25px;
 }
 
@@ -59,70 +81,92 @@ body {
 
 .top-menu .name a {
   font-size: 15.5px;
+
   color: #5f6368;
+
   text-decoration: none;
 }
 
 .top-menu .name a .subname {
   font-size: 23px;
+
   color: #5f6368;
+
   text-decoration: none;
 }
 
-/*--------------------- CONTENT -------------------------*/
-
-.main .content {
+/\--------------------- CONTENT -------------------------\/ .main .content {
   margin-left: 50px;
+
   margin-right: 50px;
+
   width: auto;
 }
 
 .main .content .name {
   font-size: 24px;
+
   font-weight: bold;
+
   padding-bottom: 40px;
 }
 
 .main .content .specialty {
   min-height: 150px;
+
   margin-bottom: 20px;
+
   width: inherit;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
     0 1px 5px 0 rgba(0, 0, 0, 0.2);
+
   background-size: cover;
+
   background-repeat: no-repeat;
+
   color: #ffffff;
+
   background-position: 0px 50%;
 }
 
 .main .content .specialty .slider {
   background-size: cover;
+
   background-repeat: no-repeat;
+
   background-position: 0px 50%;
+
   min-height: 150px;
 }
 
 .main .content .specialty:first-child {
-  //background-image: URL("img/specialty_1(1).png");
+  /* background-image: URL("img/specialty_1(1).png"); */
+
   background-color: #fff;
 }
 
 .main .content .specialty:first-child .slider {
-  //background-image: URL("img/specialty_1(2).png");
+  /* background-image: URL("img/specialty_1(2).png"); */
+
   background-color: #fff;
 }
 
 .main .content .footer {
   padding-top: 50px;
+
   height: 50px;
+
   font-size: 14px;
+
   text-align: center;
 }
 
 .main .content .footer a {
   text-decoration: none;
+
   color: #1a73e8;
 }
 
@@ -132,56 +176,83 @@ body {
 
 .main .content .specialty:hover .inner {
   min-height: 150px;
+
   background: rgb(0, 0, 0, 0.1);
+
   transition: 1s;
 }
 
 .main .content .specialty .inner {
   min-height: 150px;
+
   background: rgb(0, 0, 0, 0.3);
+
   transition: 1s;
 }
 
 .main .content .specialty .name {
   padding-left: 40px;
+
   padding-top: 40px;
+
   font-weight: 0;
+
   font-size: 20px;
+
   padding-bottom: 0px;
+
   text-shadow: 1px 1px 2px black;
 }
 
 .main .content .specialty .subname {
   padding-left: 40px;
+
   padding-top: 20px;
+
   font-weight: 0;
+
   font-size: 14px;
+
   text-shadow: 1px 1px 2px black;
 }
 
 .main .content .specialty .description {
   padding-left: 40px;
+
   padding-top: 10px;
+
   font-weight: 0;
+
   font-size: 14px;
+
   margin-right: 40px;
+
   text-align: justify;
+
   padding-bottom: 20px;
+
   text-shadow: 1px 1px 2px black;
 }
 
 .main .content .specialty .description ul {
   margin: 0px;
+
   text-shadow: 1px 1px 2px black;
 }
 
 .main .content .specialty .description a {
   margin-top: 10px;
+
   color: #ffffff;
+
   display: block;
+
   text-decoration: none;
+
   padding-top: 10px;
-  //float: right;
+
+  /* float: right; */
+
   text-shadow: 1px 1px 2px black;
 }
 
@@ -191,57 +262,86 @@ body {
 
 .main .content .specialty .button {
   background-color: #1a73e8;
+
   color: #ffffff;
+
   text-decoration: none;
+
   padding: 15px;
+
   border-radius: 5px;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
     0 1px 5px 0 rgba(0, 0, 0, 0.2);
+
   float: right;
+
   margin-right: 40px;
+
   margin-top: -70px;
+
   transition: 1s;
+
   cursor: pointer;
 }
 
 .main .content .specialty .button:hover {
   background-color: #1a60e8;
+
   transition: 1s;
 }
 
 .button {
   background-color: #1a73e8;
+
   color: #ffffff;
+
   text-decoration: none;
+
   padding: 15px;
+
   border-radius: 5px;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
     0 1px 5px 0 rgba(0, 0, 0, 0.2);
+
   float: right;
+
   margin-right: 40px;
+
   margin-top: 20px;
+
   transition: 1s;
+
   cursor: pointer;
 }
 
-/* АВТОРИЗАЦИЯ ПОЛЬЗОВАТЕЛЯ */
-.login {
+/\ АВТОРИЗАЦИЯ ПОЛЬЗОВАТЕЛЯ \/ .login {
   background-color: #ffffff;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
     0 1px 5px 0 rgba(0, 0, 0, 0.2);
+
   margin-bottom: 20px;
+
   padding: 40px;
+
   overflow: hidden;
+
   font-size: 14px;
+
   text-align: justify;
+
   width: 40%;
+
   margin: auto;
+
   margin-bottom: 100px;
 }
 
@@ -251,26 +351,39 @@ body {
 
 .main .content .login .loading {
   width: 46px;
+
   height: 46px;
+
   float: right;
+
   margin-right: 20px;
+
   display: none;
+
   margin-top: -25px;
 }
 
 .main .content .login .sub-name {
   font-size: 16px;
+
   font-weight: 100;
+
   padding-bottom: 10px;
 }
 
 .main .content .login input {
   background: none;
+
   width: calc(100% - 20px);
+
   padding: 10px;
+
   font-size: 14px;
+
   border: none;
+
   border-bottom: 1px solid #999999;
+
   margin-bottom: 20px;
 }
 
@@ -280,67 +393,101 @@ body {
 
 .main .content #password {
   background: none;
+
   width: calc(100% - 120px);
+
   padding: 10px;
+
   font-size: 14px;
+
   border: none;
+
   border-bottom: 1px solid #999999;
+
   margin-bottom: 20px;
 }
 
 .main .content .login .button {
   border: none;
+
   width: 100px;
+
   background-color: #1a73e8;
+
   color: #ffffff;
+
   text-decoration: none;
+
   padding: 15px;
+
   border-radius: 5px;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
     0 1px 5px 0 rgba(0, 0, 0, 0.2);
+
   float: right;
+
   cursor: pointer;
+
   transition: 1s;
+
   margin-top: -25px;
+
   margin-right: 0px;
+
   margin-bottom: 0px;
 }
 
 .main .content .login .button_diactive {
   border: none;
+
   width: 100px;
+
   background-color: #fd0000;
+
   color: #ffffff;
+
   text-decoration: none;
+
   padding: 15px;
+
   border-radius: 5px;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
     0 1px 5px 0 rgba(0, 0, 0, 0.2);
+
   float: right;
+
   cursor: pointer;
+
   margin-top: -25px;
+
   margin-right: 0px;
+
   margin-bottom: 0px;
 }
 
 .main .content .login .button:hover {
   background-color: #1a60e8;
+
   transition: 1s;
 }
 
-/* УСПЕШНАЯ ЗАГРУЗКА ДАННЫХ */
-.content .success {
+/\ УСПЕШНАЯ ЗАГРУЗКА ДАННЫХ \/ .content .success {
   width: 100%;
+
   text-align: center;
 }
 
 .content .success img {
   width: 256px;
+
   border-radius: 50%;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
@@ -355,38 +502,56 @@ body {
   color: red;
 }
 
-/* ОШИБКА */
-.input-error {
+/\ ОШИБКА \/ .input-error {
   background-color: #ff9797;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
     0 1px 5px 0 rgba(0, 0, 0, 0.2);
+
   font-size: 14px;
+
   margin-bottom: 20px;
+
   padding: 20px;
+
   overflow: hidden;
+
   font-size: 14px;
+
   text-align: justify;
+
   font-size: 20px;
+
   color: #000;
+
   font-weight: bold;
+
   display: none;
 }
 
 .input-error .close {
   width: 15px;
+
   height: 15px;
+
   float: right;
+
   margin-right: -10px;
+
   margin-top: -10px;
+
   cursor: pointer;
 }
 
 .input-error img {
   width: 30px;
+
   height: 30px;
+
   margin-right: 20px;
+
   float: left;
 }
 
@@ -400,56 +565,73 @@ body {
 
 .messages input {
   width: calc(100% - 135px);
+
   height: 50px;
 }
 
 .al-card {
   background: #ffffff;
+
   box-shadow:
     0 2px 2px 0 rgba(0, 0, 0, 0.14),
     0 3px 1px -2px rgba(0, 0, 0, 0.12),
     0 1px 5px 0 rgba(0, 0, 0, 0.2);
+
   padding: 24px;
+
   margin-bottom: 24px;
+
   font-size: 14px;
+
   scroll-margin-top: 120px;
 }
 
 .al-title {
   font-size: 20px;
+
   font-weight: bold;
+
   margin-bottom: 16px;
 }
 
 .al-sub {
   font-size: 13px;
+
   font-weight: normal;
+
   color: #5f6368;
+
   margin-left: 10px;
 }
 
-/* таблицы */
-.al-scroll {
+/\ таблицы \/ .al-scroll {
   overflow-x: auto;
 }
 
 .al-table {
   width: 100%;
+
   border-collapse: collapse;
 }
 
 .al-table th,
 .al-table td {
   padding: 10px 12px;
+
   text-align: left;
+
   border-bottom: 1px solid #e0e3e7;
+
   vertical-align: top;
 }
 
 .al-table th {
   background: #f1f3f4;
+
   font-weight: normal;
+
   color: #5f6368;
+
   white-space: nowrap;
 }
 
@@ -463,6 +645,7 @@ body {
 
 .al-online {
   color: #188038;
+
   font-weight: bold;
 }
 
@@ -472,60 +655,90 @@ body {
 
 .al-empty {
   text-align: center;
+
   color: #5f6368;
+
   padding: 30px 0;
 }
 
 .al-badge {
   display: inline-block;
+
   color: #ffffff;
+
   padding: 3px 10px;
+
   border-radius: 12px;
+
   font-size: 12px;
 }
 
 .al-filters {
   display: flex;
+
   flex-wrap: wrap;
+
   gap: 16px;
+
   align-items: flex-end;
 }
 
 .al-filters label {
   display: flex;
+
   flex-direction: column;
+
   font-size: 13px;
+
   color: #5f6368;
+
   min-width: 150px;
 }
 
 .al-filters input,
 .al-filters select {
   margin-top: 6px;
+
   padding: 9px 10px;
+
   font-size: 14px;
+
   font-family: inherit;
+
   border: 1px solid #dadce0;
+
   border-radius: 4px;
+
   background: #ffffff;
+
   color: #202124;
 }
 
 .al-actions {
   display: flex;
+
   gap: 10px;
 }
 
 .al-btn {
   display: inline-block;
+
   border: none;
+
   cursor: pointer;
+
   text-decoration: none;
+
   font-family: inherit;
+
   background: #1a73e8;
+
   color: #ffffff;
+
   padding: 10px 20px;
+
   border-radius: 4px;
+
   font-size: 14px;
 }
 
@@ -535,6 +748,7 @@ body {
 
 .al-btn-light {
   background: #f1f3f4;
+
   color: #202124;
 }
 
@@ -544,13 +758,17 @@ body {
 
 .al-grid {
   display: grid;
+
   grid-template-columns: 1fr 1fr;
+
   gap: 24px;
 }
 
 .al-chart {
   border: 1px solid #e0e3e7;
+
   padding: 16px;
+
   min-width: 0;
 }
 
@@ -560,44 +778,96 @@ body {
 
 .al-chart-title {
   font-size: 15px;
+
   margin-bottom: 8px;
 }
 
 .al-legend {
   display: flex;
+
   flex-wrap: wrap;
+
   gap: 6px 16px;
+
   font-size: 13px;
+
   margin-top: 8px;
+
   color: #202124;
 }
 
 .al-legend i {
   display: inline-block;
+
   width: 10px;
+
   height: 10px;
+
   border-radius: 2px;
+
   margin-right: 6px;
 }
 
-#chartActions {
+\#chartActions {
   display: flex;
+
   flex-wrap: wrap;
+
   align-items: center;
+
   justify-content: center;
+
   gap: 10px;
 }
 
-#chartActions svg {
+\#chartActions svg {
   max-width: 300px;
 }
 
-#chartActions .al-legend {
+\#chartActions .al-legend {
   flex-direction: column;
 }
 
 @media (max-width: 900px) {
   .al-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Адаптация журнала событий */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.main .content {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.al-card {
+  border-radius: 6px;
+}
+
+@media (max-width: 700px) {
+  .main .content {
+    margin: 0;
+    padding: 0 12px;
+  }
+
+  .al-card {
+    padding: 16px;
+  }
+
+  .al-filters label {
+    min-width: min(100%, 220px);
+    flex: 1 1 100%;
+  }
+
+  .al-actions {
+    width: 100%;
+    flex-wrap: wrap;
   }
 }
